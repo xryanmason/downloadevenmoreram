@@ -1,0 +1,13 @@
+{
+  "name": "downloadevenmoreram",
+  "compatibility_date": "2025-08-18",
+  "assets": {
+    "directory": "./"
+  },
+  "routes": [
+    {
+      "pattern": "downloadevenmoreram.com",
+      "custom_domain": true
+    }
+  ]
+}
